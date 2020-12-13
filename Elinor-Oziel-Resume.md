@@ -1,4 +1,4 @@
-<div align="center">Elinor Ruth Oziel **This text is bold.**
+<div align="center">**Elinor Ruth Oziel**
 <div align="center"> 443-535-2206
 <div align="center">Baltimore, MD
 <div align="center">elinoroziel@gmail.com
