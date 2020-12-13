@@ -2,7 +2,7 @@
 <div align="center"> 443-535-2206
 <div align="center">Baltimore, MD
 <div align="center">elinoroziel@gmail.com
-<div align="center">Fluent in English, Spanish (semi-fluent), Hebrew (semi-fluent)
+__<div align="center">Fluent in English, Spanish (semi-fluent), Hebrew (semi-fluent)__
 
 
 # CAREER SUMMARY
