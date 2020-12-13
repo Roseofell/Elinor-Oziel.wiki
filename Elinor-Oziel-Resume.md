@@ -1,9 +1,5 @@
-<div align="center"> **Elinor Ruth Oziel**
-**<div align="center"> Elinor Oziel**
-<div align="center"> 443-535-2206
-<div align="center">Baltimore, MD
-<div align="center">elinoroziel@gmail.com
-__<di 
+**Elinor Oziel**
+
 
 # CAREER SUMMARY
 * Technical Writer and Technical Support/Business Analyst with more than eight (8) years’ experience specializing in supply chain, procurement, business, accounting, finance, logistics and software within the DoD, financial and healthcare industry
