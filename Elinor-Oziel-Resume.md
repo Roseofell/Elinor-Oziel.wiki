@@ -8,8 +8,7 @@
 * Strong oral and written communication; collaborates with customers to identify needs prior to contract negotiations and thus, create a strong brand for the organization
 
 
-
-# Core Competencies
+<div align="center">## Core Competencies</div>
 SnagIt* Time Management* Business Analysis * Accounting * End-User Training * Excel * Wiki* Excel Functions
 Confluence * Jira * Presenting* Bookkeeping* Social Media * Supply Chain Management
 * Defense Collaboration Services (DCS) * Jabber* MS Teams * GTG-F Tool SME * Business Processes
