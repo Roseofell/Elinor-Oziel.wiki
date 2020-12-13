@@ -1,8 +1,6 @@
 **<div align="center">Elinor Oziel</div>**
 <div align="center">Baltimore, Maryland</div>
 <div align="center">443-535-2206</div>
-
-
 # CAREER SUMMARY
 * Technical Writer and Technical Support/Business Analyst with more than eight (8) years’ experience specializing in supply chain, procurement, business, accounting, finance, logistics and software within the DoD, financial and healthcare industry
 *  Effectively develops and collaborates with managers to develop effective strategies and business/operational processes or plans that transitions teams from an SDLC to an Agile method
