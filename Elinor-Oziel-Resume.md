@@ -10,8 +10,10 @@
 
 ## <div align="center">Core Competencies</div>
 <div align="center">SnagIt* Time Management* Business Analysis * Accounting * End-User Training * Excel * Wiki* Excel Functions
-Confluence * Jira * Presenting* Bookkeeping* Social Media * Supply Chain Management* Defense Collaboration Services (DCS) * Jabber* MS Teams * GTG-F Tool SME * Business Processes * SOPs * Training Development Plans * MS Teams * XML *HTML *Markdown</div>
-PROFESSIONAL EXPERIENCE
+Confluence * Jira * Presenting* Bookkeeping* Social Media * Supply Chain Management* Defense Collaboration Services (DCS) * Jabber* MS Teams * GTG-F Tool SME * Business Processes * SOPs * Training Development Plans * MS Teams * XML *HTML *Markdown </div>
+
+
+## PROFESSIONAL EXPERIENCE
 February 2020 – Present                Credence Management Solutions LLC (DISA), Fort Meade, MD 
 Lead Technical Writer and Trainer (GTG-F Technical/ Business Process Documentation and Training)
 * Supports and trains trainers in developing training courses, instructor materials (course outline, background material, and training aids), and student materials (course manuals, workbooks, and handouts)
