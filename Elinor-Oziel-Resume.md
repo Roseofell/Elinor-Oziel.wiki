@@ -1,4 +1,4 @@
-**<div align="center">Elinor Oziel**
+**<div align="center">Elinor Oziel**</div>
 <div align="center">Baltimore, Maryland</div>
 <div align="center">443-535-2206</div>
 
