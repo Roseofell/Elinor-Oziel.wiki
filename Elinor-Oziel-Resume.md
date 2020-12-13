@@ -1,15 +1,14 @@
-<div align="center">The derogatory term “scrub” means several different things. One defin
-Elinor Ruth Oziel
-443-535-2206
-Baltimore, MD
-elinoroziel@gmail.com
-Fluent in English, Spanish (semi-fluent), Hebrew (semi-fluent)
+<div align="center">Elinor Ruth Oziel
+<div align="center"> 443-535-2206
+<div align="center">Baltimore, MD
+<div align="center">elinoroziel@gmail.com
+<div align="center">Fluent in English, Spanish (semi-fluent), Hebrew (semi-fluent)
 
 
 # CAREER SUMMARY
 * Technical Writer and Technical Support/Business Analyst with more than eight (8) years’ experience specializing in supply chain, procurement, business, accounting, finance, logistics and software within the DoD, financial and healthcare industry
-* Effectively develops and collaborates with managers to develop effective strategies and business/operational processes or plans that transitions teams from an SDLC to an Agile method
-* Expertise working within budget and timeframe guidelines to supply customers with valued products and services
+*  Effectively develops and collaborates with managers to develop effective strategies and business/operational processes or plans that transitions teams from an SDLC to an Agile method
+* Expertise working within budget and time-frame guidelines to supply customers with valued products and services
 * Negotiate with vendors saving the organization money; garnered a 20% discount on a measuring device while keeping within department budget (NASA)
 * Instrumental in preparing meetings in which staff discusses goals, deadlines, and objectives; increased productivity 50%
 * Strong oral and written communication; collaborates with customers to identify needs prior to contract negotiations and thus, create a strong brand for the organization
